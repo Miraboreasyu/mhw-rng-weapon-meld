@@ -1,0 +1,13 @@
+build/
+*.obj
+*.pdb
+*.exp
+*.lib
+*.dll
+*.exe
+*.zip
+*.log
+*.bin
+__pycache__/
+.vs/
+/docs/nexus/
